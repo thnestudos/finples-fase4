@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+@theme {
+  --color-verde-escuro: #145c43;
+  --color-grafite: #55665b;
+
+  --color-fundo-claro: #fbfcf6;
+  --color-fundo: #eaf2e9;
+
+  --color-salvia-claro: #bad0bf;
+  --color-salvia: #a0bdab;
+  --color-salvia-escuro: #789b8a;
+
+  --color-dourado-escuro: #ab8322;
+  --color-dourado-claro: #f1db8d;
+  --color-dourado-suave: #f9efcb;
+
+  --color-card: #fffef9;
+  --color-campo: #f5f8f3;
+}
