@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  
   --color-verde-escuro: #145c43;
   --color-grafite: #55665b;
 
