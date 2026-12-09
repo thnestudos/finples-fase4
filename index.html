@@ -48,13 +48,69 @@
           </label>
 
           <!-- Formulário: Criar conta -->
-          <form class="col-span-2 hidden px-8 pt-6 pb-8 peer-checked/criar:block">
-            Formulário de cadastro (próximo passo)
+          <form action="#em-construcao" method="get" class="col-span-2 hidden px-8 pt-6 pb-8 peer-checked/criar:block">
+            <p class="text-sm leading-relaxed">Grátis, rápido e fácil.<br>Basta preencher os dados abaixo.</p>
+
+            <div class="mt-6 space-y-4">
+              <div>
+                <label for="criar-nome" class="block text-sm font-medium text-verde-escuro">Nome completo</label>
+                <input type="text" id="criar-nome" name="nome" placeholder="Digite seu nome" autocomplete="name" required
+                       class="mt-2 w-full rounded-lg border border-borda bg-campo px-4 py-3 text-sm
+                              placeholder:text-grafite/60 focus:border-dourado focus:outline-none focus:ring-2 focus:ring-dourado/40">
+              </div>
+
+              <div>
+                <label for="criar-email" class="block text-sm font-medium text-verde-escuro">E-mail</label>
+                <input type="email" id="criar-email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required
+                       class="mt-2 w-full rounded-lg border border-borda bg-campo px-4 py-3 text-sm
+                              placeholder:text-grafite/60 focus:border-dourado focus:outline-none focus:ring-2 focus:ring-dourado/40">
+              </div>
+
+              <div>
+                <label for="criar-senha" class="block text-sm font-medium text-verde-escuro">Senha</label>
+                <input type="password" id="criar-senha" placeholder="Crie uma senha" autocomplete="new-password" required
+                       class="mt-2 w-full rounded-lg border border-borda bg-campo px-4 py-3 text-sm
+                              placeholder:text-grafite/60 focus:border-dourado focus:outline-none focus:ring-2 focus:ring-dourado/40">
+              </div>
+            </div>
+
+            <button type="submit"
+                    class="mt-6 w-full cursor-pointer rounded-lg bg-linear-to-r from-dourado-escuro via-dourado-claro to-dourado-escuro
+                           py-3 text-sm font-semibold text-cafe shadow-md transition hover:brightness-105">
+              Criar conta
+            </button>
           </form>
 
           <!-- Formulário: Entrar -->
-          <form class="col-span-2 hidden px-8 pt-6 pb-8 peer-checked/entrar:block">
-            Formulário de login (próximo passo)
+          <form action="#em-construcao" method="get" class="col-span-2 hidden px-8 pt-6 pb-8 peer-checked/entrar:block">
+            <p class="text-sm leading-relaxed">Que bom te ver de novo! Acesse sua conta.</p>
+
+            <div class="mt-6 space-y-4">
+              <div>
+                <label for="entrar-email" class="block text-sm font-medium text-verde-escuro">E-mail</label>
+                <input type="email" id="entrar-email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required
+                       class="mt-2 w-full rounded-lg border border-borda bg-campo px-4 py-3 text-sm
+                              placeholder:text-grafite/60 focus:border-dourado focus:outline-none focus:ring-2 focus:ring-dourado/40">
+              </div>
+
+              <div>
+                <label for="entrar-senha" class="block text-sm font-medium text-verde-escuro">Senha</label>
+                <input type="password" id="entrar-senha" placeholder="Digite sua senha" autocomplete="current-password" required
+                       class="mt-2 w-full rounded-lg border border-borda bg-campo px-4 py-3 text-sm
+                              placeholder:text-grafite/60 focus:border-dourado focus:outline-none focus:ring-2 focus:ring-dourado/40">
+                <div class="mt-2 text-right">
+                  <a href="#em-construcao" class="text-xs font-semibold text-verde-escuro underline underline-offset-2 hover:text-dourado-escuro">
+                    Esqueci minha senha
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <button type="submit"
+                    class="mt-6 w-full cursor-pointer rounded-lg bg-linear-to-r from-dourado-escuro via-dourado-claro to-dourado-escuro
+                           py-3 text-sm font-semibold text-cafe shadow-md transition hover:brightness-105">
+              Entrar
+            </button>
           </form>
 
         </div>
@@ -131,6 +187,20 @@
       </section>
 
     </main>
+
+    <!-- Aviso: em construção (aparece ao enviar um formulário) -->
+    <div id="em-construcao" role="dialog" aria-labelledby="titulo-aviso"
+         class="fixed inset-0 hidden items-center justify-center bg-verde-escuro/40 p-8 target:flex">
+      <div class="w-full max-w-sm rounded-2xl border border-dourado-claro/60 bg-card p-8 text-center shadow-xl">
+        <h2 id="titulo-aviso" class="text-lg font-semibold text-verde-escuro">Página em construção</h2>
+        <p class="mt-2 text-sm leading-relaxed">Estamos preparando esta parte do Finple$.<br>Ela estará disponível nas próximas versões.</p>
+        <a href="#"
+           class="mt-6 block w-full rounded-lg bg-linear-to-r from-dourado-escuro via-dourado-claro to-dourado-escuro
+                  py-3 text-sm font-semibold text-cafe shadow-md transition hover:brightness-105">
+          Voltar
+        </a>
+      </div>
+    </div>
 
   </body>
 </html>
