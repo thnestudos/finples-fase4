@@ -2,7 +2,7 @@
 
 @theme {
   --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
-  
+
   --color-verde-escuro: #145c43;
   --color-grafite: #55665b;
 
@@ -19,4 +19,8 @@
 
   --color-card: #fffef9;
   --color-campo: #f5f8f3;
+
+  --color-dourado: #dfc373;
+  --color-borda: #e3e8dd;
+  --color-cafe: #2b2108;
 }
